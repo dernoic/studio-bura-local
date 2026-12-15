@@ -19,6 +19,7 @@ import CapabilityIntro from "@/components/case-study/CapabilityIntro";
 import ChainDiagram from "@/components/case-study/ChainDiagram";
 import BoardBlock from "@/components/case-study/BoardBlock";
 import FloorFlow from "@/components/case-study/FloorFlow";
+import PlatformNotes from "@/components/case-study/PlatformNotes";
 import AiPanel from "@/components/case-study/AiPanel";
 import DecisionBlock from "@/components/case-study/DecisionBlock";
 import AiChainSection from "@/components/case-study/AiChainSection";
@@ -103,6 +104,7 @@ import Risk_Floor_claimed from "@/assets/projects/Risk_Floor_claimed.webp";
 import Risk_Floor_done from "@/assets/projects/Risk_Floor_done.webp";
 import Risk_Floor_not_ready from "@/assets/projects/Risk_Floor_not_ready.webp";
 import Risk_Floor_blocked from "@/assets/projects/Risk_Floor_blocked.webp";
+import Risk_Floor_platform_notes from "@/assets/projects/Risk_Floor_platform_notes.webp";
 import Risk_AI_assessed from "@/assets/projects/Risk_AI_assessed.webp";
 import Risk_Decide_nudged from "@/assets/projects/Risk_Decide_nudged.webp";
 import Risk_Decide_dismissed from "@/assets/projects/Risk_Decide_dismissed.webp";
@@ -307,11 +309,16 @@ const ProjectDetail = () => {
                 flow={project.caseStudy.floor}
                 images={{
                   unclaimed: { src: Risk_Floor_unclaimed, width: 512, height: 558 },
-                  claimed: { src: Risk_Floor_claimed, width: 512, height: 639 },
+                  claimed: { src: Risk_Floor_claimed, width: 512, height: 673 },
                   done: { src: Risk_Floor_done, width: 512, height: 465 },
                   notReady: { src: Risk_Floor_not_ready, width: 512, height: 1050 },
                   blocked: { src: Risk_Floor_blocked, width: 512, height: 583 },
                 }}
+              />
+              <CapabilityIntro intro={project.caseStudy.platformIntro} />
+              <PlatformNotes
+                content={project.caseStudy.platform}
+                image={{ src: Risk_Floor_platform_notes, width: 2000, height: 1684 }}
               />
               <CapabilityIntro intro={project.caseStudy.aiIntro} overlay={overlays?.dash4a} />
               <AiPanel

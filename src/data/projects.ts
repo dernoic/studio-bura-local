@@ -273,7 +273,7 @@ export const projects: Project[] = [
       floor: {
         alts: {
           unclaimed: "Floor app task: Racking, unclaimed, due today at 6:00 PM, with an “I’ll take this” button.",
-          claimed: "The task claimed by you at 3:10 PM, with a “Mark done” button and a “Not ready” link.",
+          claimed: "The task claimed by you at 3:10 PM, with a “Mark done” button and a full-width “Not ready” button under it.",
           done: "The task marked done by Sales floor at 5:42 PM.",
           notReady:
             "A sheet asking “Why isn’t this ready?”: Paint isn’t finished, Racking not on site, Not enough people this shift, Something else.",
@@ -318,6 +318,74 @@ export const projects: Project[] = [
         },
         altPathLabel: "If it isn’t ready",
         takeaway: ["Effort rises only where the signal is worth more:", "done is one tap, a problem is one extra screen."],
+      },
+      platformIntro: {
+        label: "Platform notes",
+        heading: "Built for the phone already in their pocket",
+        paragraphs: [
+          [
+            "Floor teams don’t sit at a desk: there’s one shared computer per department, and everyone else is on the move. So the floor side is a native iOS and Android app on the phones people already carry. It uses a work sign-in, keeps work data apart from personal data, and stays quiet outside the shift. It asks for notification permission the first time someone takes a task, and only a nudge that can cost the launch comes through as time-sensitive.",
+          ],
+        ],
+      },
+      platform: {
+        imageAlt:
+          "Two floor app screens with five numbered notes: 1 the back link, 2 the Claimed status chip, 3 the task title, 4 the Mark done and Not ready buttons, 5 the “Why isn’t this ready?” bottom sheet.",
+        tableCaption: "Platform decisions on iOS and Android, numbered like the notes in the image",
+        columns: {
+          number: "#",
+          numberName: "Note",
+          decision: "Decision",
+          ios: "iOS",
+          android: "Android",
+          why: "Why on the floor",
+        },
+        // Non-breaking spaces keep each size ("44 × 44 pt", "53 pt") on one line.
+        rows: [
+          {
+            number: 1,
+            decision: "Back never confirms",
+            ios: "Edge swipe back",
+            android: "System back gesture",
+            why: "Leaving a screen never marks a task done or not ready.",
+          },
+          {
+            number: 2,
+            decision: "Every tap confirms",
+            ios: "Haptic feedback",
+            android: "Haptic feedback",
+            why: "Plus a visible state change. No sounds on a noisy floor.",
+          },
+          {
+            number: 3,
+            decision: "Text scales",
+            ios: "Dynamic Type",
+            android: "Font scale",
+            why: "Step names wrap and never truncate. They’re read at arm’s length under bright lights.",
+          },
+          {
+            number: 4,
+            decision: "Targets for moving hands",
+            ios: "44\u00A0×\u00A044\u00A0pt minimum",
+            android: "48\u00A0×\u00A048\u00A0dp minimum",
+            why: "Both actions are full width: Mark done 53\u00A0pt, Not ready 48\u00A0pt. People tap them walking, often with one hand full.",
+          },
+          {
+            number: 5,
+            decision: "Reasons in a bottom sheet",
+            ios: "Sheet with grabber, swipe down to close",
+            android: "Modal bottom sheet, back closes it",
+            why: "Reachable with one hand; closing never loses the chosen reason.",
+          },
+        ],
+        decision: [
+          { kind: "dropped", label: "DROPPED", lines: ["“Not ready” as a small text link"] },
+          {
+            kind: "chose",
+            label: "CHOSE",
+            lines: ["A full-width secondary button.", "Reporting a block has to be as easy to hit as finishing a task."],
+          },
+        ],
       },
       aiIntro: {
         heading: "Late isn’t the same as at risk",

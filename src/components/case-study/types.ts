@@ -177,6 +177,26 @@ export interface AiChainContent {
   columns: { label: string; items: string[] }[];
 }
 
+// One row of the platform table (PlatformNotes): the number matches a marker in the annotated image.
+export interface PlatformNoteRow {
+  number: number;
+  decision: string;
+  ios: string;
+  android: string;
+  why: string;
+}
+
+// Platform notes (PlatformNotes): an annotated image, a table of platform decisions and a DecisionNote.
+export interface PlatformNotesContent {
+  imageAlt: string;
+  // Accessible name of the table (an sr-only caption).
+  tableCaption: string;
+  // Column headings. The number column shows "#"; numberName is what screen readers read instead.
+  columns: { number: string; numberName: string; decision: string; ios: string; android: string; why: string };
+  rows: PlatformNoteRow[];
+  decision: DecisionRow[];
+}
+
 export interface CaseStudyContent {
   // Project accent colours as HSL channels ("218 75.6% 46.7%"), set as --project-accent and
   // --project-accent-strong on the case study's page wrapper.
@@ -205,6 +225,8 @@ export interface CaseStudyContent {
   board: BoardBlockContent;
   floorIntro: CapabilityIntroContent;
   floor: FloorFlowContent;
+  platformIntro: CapabilityIntroContent;
+  platform: PlatformNotesContent;
   aiIntro: CapabilityIntroContent;
   aiPanel: AiPanelRow[];
   decideIntro: CapabilityIntroContent;
