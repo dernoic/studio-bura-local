@@ -15,7 +15,7 @@
 
 .ssd {
   --ssd-text: #2b2a28;
-  --ssd-muted: #94918e;
+  --ssd-strikeout: #767370; /* Price strikeout: 4.7:1 on white (WCAG 1.4.3) */
   --ssd-sale: #c04a4a;
   --ssd-border: #dad8d5;
   --ssd-selected: #2f6b5d;

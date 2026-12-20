@@ -132,7 +132,7 @@ const SubscribeSaveDemo = ({ caption, className, style }: SubscribeSaveDemoProps
         }}
       >
         {/* Headline price: follows the chosen option */}
-        <p className="absolute right-[651px] top-[54px] whitespace-nowrap text-[14px] leading-5 text-[var(--ssd-muted)] line-through">
+        <p className="absolute right-[651px] top-[54px] whitespace-nowrap text-[14px] leading-5 text-[var(--ssd-strikeout)] line-through">
           <span className="sr-only">Regular price </span>€32,40
         </p>
         <div className="absolute right-[546px] top-10 h-9 text-[30px] leading-9 text-[var(--ssd-sale)]">
