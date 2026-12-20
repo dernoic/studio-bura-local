@@ -41,11 +41,11 @@ const MAX_IMAGE_BYTES = 1_000_000;
 // Descriptions for the listing pages. Pages without one use SITE_DESCRIPTION.
 const LISTING_DESCRIPTIONS = {
   projects:
-    "Digital product and interior design projects by Studio Bura, from B2B tools and AI-assisted apps to sensory children's rooms.",
+    "Digital product and interior design projects by Studio Bura, from B2B tools and AI-assisted apps to sensory children’s rooms.",
   digital:
     "Digital product design case studies by Studio Bura: B2B tools, e-commerce, AI-assisted and mobile products, from research to tested interface.",
   interior:
-    "Interior design projects by Studio Bura: residential spaces and sensory, neurodesign-based children's rooms.",
+    "Interior design projects by Studio Bura: residential spaces and sensory, neurodesign-based children’s rooms.",
 };
 
 // Routes inside a project that need their own entry, so a shared or direct link gets a 200 and the

@@ -43,7 +43,7 @@ export const shell = {
   backShort: "← Case study", // 480px and below
   backLabel: "Back to case study", // read by screen readers when the short text is shown
   label: "Interactive prototype · actions are simulated",
-  footer: "Data shown is illustrative and does not reflect real client figures.",
+  footer: "All data shown is illustrative.",
   // App sidebar. Only Builds is real; Setup and Activity are shown for context and go nowhere.
   nav: {
     label: "Main",
@@ -195,8 +195,8 @@ export const details = {
   hero: {
     aiLabel: "Assessed by AI",
     meta: "Carpentry team · not confirmed",
-    title: "Paint for tomorrow isn't confirmed yet",
-    body: "Paint is booked for Jun 14 and needs 24h to dry before racking can start on Jun 15. Nobody has confirmed it's going ahead.",
+    title: "Paint for tomorrow isn’t confirmed yet",
+    body: "Paint is booked for Jun 14 and needs 24h to dry before racking can start on Jun 15. Nobody has confirmed it’s going ahead.",
     nudge: "Nudge Carpentry team",
     backToDraft: "Back to the draft",
   },
@@ -223,12 +223,12 @@ export const details = {
       { label: "Upstream", text: "Assembly is done (closed Jun 11, read from AssemblyHub). Nothing stops paint from starting." },
       { label: "Gate", text: "24h dry time after paint, before racking can start." },
       { label: "Freezes", text: "Racking (Jun 15) and Signage (Jun 16) are waiting on paint." },
-      { label: "Cost to launch", text: "One day's slip uses up Jun 17, the only buffer. Two days miss the locked Jun 18 launch." },
+      { label: "Cost to launch", text: "One day’s slip uses up Jun 17, the only buffer. Two days miss the locked Jun 18 launch." },
     ],
   },
   notFlagged: {
-    heading: "Why Signage isn't flagged",
-    body: "Signage is late, but the supplier confirmed delivery for Jun 14 and it isn't installed until Jun 16, so it doesn't block anything before then.",
+    heading: "Why Signage isn’t flagged",
+    body: "Signage is late, but the supplier confirmed delivery for Jun 14 and it isn’t installed until Jun 16, so it doesn’t block anything before then.",
   },
   evidence: {
     heading: "Evidence",
