@@ -545,7 +545,7 @@ export const projects: Project[] = [
       heading: "From design to developer handoff",
       paragraphs: [
         [
-          "Every component ships with a handoff spec: anatomy, states, motion, tokens, responsive rules and accessibility. Preparing this one surfaced nine issues in the Figma source; six are fixed or decided, the rest are next.",
+          "Every component ships with a handoff spec: anatomy, states, motion, tokens, responsive rules and accessibility. Preparing this one surfaced ten issues in the Figma source; seven are fixed or decided, the rest are next.",
         ],
       ],
     },

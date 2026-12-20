@@ -18,6 +18,7 @@
   --ssd-strikeout: #767370; /* Price strikeout: 4.7:1 on white (WCAG 1.4.3) */
   --ssd-sale: #c04a4a;
   --ssd-border: #dad8d5;
+  --ssd-radio-ring: #94918e; /* unselected radio ring: 3.1:1 on white (WCAG 1.4.11) */
   --ssd-selected: #2f6b5d;
   --ssd-ease: cubic-bezier(0.65, 0, 0.35, 1); /* ease-in-out */
   --ssd-ease-out: cubic-bezier(0.22, 1, 0.36, 1);

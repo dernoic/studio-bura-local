@@ -230,9 +230,10 @@ const SubscribeSaveDemo = ({ caption, className, style }: SubscribeSaveDemoProps
   );
 };
 
-// Radio from the design system: grey ring; the selected dot scales in over it
+// Radio from the design system: grey ring (darker than the card borders, so the empty radio reaches 3:1);
+// the selected dot, a full 16px disc, scales in over it
 const Radio = () => (
-  <span className="relative block size-4 shrink-0 rounded-full border border-[var(--ssd-border)] bg-white">
+  <span className="relative block size-4 shrink-0 rounded-full border border-[var(--ssd-radio-ring)] bg-white">
     <img src={radioChecked} alt="" width={16} height={16} className="ssd-radio-dot absolute -inset-px" />
   </span>
 );
