@@ -80,3 +80,7 @@ Case study pages (src/pages/ProjectDetail.tsx) are being converted from exported
   4. Run `npm run dev` and open the page at 1440 wide with `?overlay=1` (e.g. `/projects/digital/risk-triage-tool?overlay=1`).
 - Keep the overlay out of production: string paths behind `import.meta.env.DEV`, never an `import`, and the overlay image's width and offset as inline styles, not classes. Production builds then contain no design-ref paths and no overlay image, and `npm run build` works without `design-ref/`. That matters: the site deploys from GitHub Actions (.github/workflows/deploy.yml), which runs `npm ci` and `npm run build` on a clean checkout of main at every push and publishes `dist` to the gh-pages branch, and that checkout has no `design-ref/`.
 - Check at 1440 (the Figma width: 1352px content), 1280, 390 and 320, then run `npm run build`. For a section with its own breakpoint, also check both sides of it (FloorFlow: 1280 and 1024). For a section that scrolls sideways, confirm it fits at 1280 and that at 390 and 320 only its container scrolls, not the page.
+
+## Site maintenance
+
+Technical health of the live site (status codes, link previews, sitemap, old links, alt text, image weight) follows `.claude/skills/site-maintenance/SKILL.md`. Changes go on a `maintenance/…` branch as a pull request, never straight to main.
