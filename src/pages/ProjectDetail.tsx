@@ -506,7 +506,7 @@ const ProjectDetail = () => {
               The concept balances aesthetics, functionality, and environmental consciousness, focusing on how the space supports everyday life.
             </p>
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
-              In the living area, a deep green centerpiece anchors the space, complemented by wood and anthracite elements for depth and contrast. Subtle details, like the Arigato wall lamps by local brand Grupa Studio, add rhythm and intimacy to evening routines while reinforcing the project's commitment to sustainability and local production. The timeless CH07 Shell Chair by Hans J. Wegner introduces an iconic design reference, elevating the interior with a piece that embodies both heritage and sculptural elegance.
+              In the living area, a deep green centerpiece anchors the space, complemented by wood and anthracite elements for depth and contrast. Subtle details, like the Arigato wall lamps by local brand Grupa Studio, add rhythm and intimacy to evening routines while reinforcing the project’s commitment to sustainability and local production. The timeless CH07 Shell Chair by Hans J. Wegner introduces an iconic design reference, elevating the interior with a piece that embodies both heritage and sculptural elegance.
             </p>
           </div>
 
@@ -830,7 +830,7 @@ const ProjectDetail = () => {
               The concept is a modern style shaped by warm and cool tones, natural materials and a sense of clean, open space. Contrasting details and a close visual link to the brand, its logo and its vision, carry the message of the studio: a professional approach, expert education, aesthetics as the core of the craft, and care for every detail.
             </p>
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
-              The atmosphere is calm, airy and fresh. The focus is on each person's natural beauty, and the space lets clients feel just as natural and at ease. Concrete, olive trees, white textiles, black metal details, arched mirrors, warm backlighting and glass make up the material palette.
+              The atmosphere is calm, airy and fresh. The focus is on each person’s natural beauty, and the space lets clients feel just as natural and at ease. Concrete, olive trees, white textiles, black metal details, arched mirrors, warm backlighting and glass make up the material palette.
             </p>
           </div>
 
@@ -982,7 +982,7 @@ const ProjectDetail = () => {
           {/* Closing Text */}
           <div className="mt-16 sm:mt-24 max-w-[800px] mx-auto px-4 sm:px-6 text-center">
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
-              Developed in close collaboration with the client, the result is a functional space that reflects the brand's values, highlights natural beauty and supports a professional approach.
+              Developed in close collaboration with the client, the result is a functional space that reflects the brand’s values, highlights natural beauty and supports a professional approach.
             </p>
           </div>
         </section>
@@ -1164,11 +1164,11 @@ const ProjectDetail = () => {
             </h2>
 
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground mb-6 sm:mb-8">
-              This children's room was designed as a sensory-oriented environment that grows with the child through play, movement, and imagination.
+              This children’s room was designed as a sensory-oriented environment that grows with the child through play, movement, and imagination.
             </p>
 
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
-              The project explores how spatial flow, sensory stimulation, and clear zoning can support a child's neurological, emotional, and motor development.
+              The project explores how spatial flow, sensory stimulation, and clear zoning can support a child’s neurological, emotional, and motor development.
             </p>
           </div>
         </section>
@@ -1180,13 +1180,13 @@ const ProjectDetail = () => {
           <div className="max-w-container mx-auto px-4 sm:px-6">
             <img
               src={childrensRoomZones}
-              alt="Children's room zones diagram"
+              alt="Children’s room zones diagram"
               className="w-full h-auto mb-4 sm:mb-6"
             />
 
             <div className="max-w-container mx-auto text-center">
               <p className="text-sm sm:text-base leading-relaxed text-muted-foreground mb-6 sm:mb-8">
-                The room is organized into distinct yet interconnected zones — a sensory wall, sensory activity equipment area, toy storage, sitting area, and sleeping area. This structure enables flexible use of space and intuitive movement, allowing the environment to adapt to the child's changing needs over time.
+                The room is organized into distinct yet interconnected zones — a sensory wall, sensory activity equipment area, toy storage, sitting area, and sleeping area. This structure enables flexible use of space and intuitive movement, allowing the environment to adapt to the child’s changing needs over time.
               </p>
 
               <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
@@ -1214,12 +1214,12 @@ const ProjectDetail = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
               <img
                 src={childrensRoomNeuro1}
-                alt="Children's room sensory design"
+                alt="Children’s room sensory design"
                 className="w-full h-auto"
               />
               <img
                 src={childrensRoomNeuro2}
-                alt="Children's room pegboard wall"
+                alt="Children’s room pegboard wall"
                 className="w-full h-auto"
               />
             </div>
@@ -1236,12 +1236,12 @@ const ProjectDetail = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
               <img
                 src={childrensRoomHouse1}
-                alt="Children's room storage house"
+                alt="Children’s room storage house"
                 className="w-full h-auto"
               />
               <img
                 src={childrensRoomHouse2}
-                alt="Children's room play house"
+                alt="Children’s room play house"
                 className="w-full h-auto"
               />
             </div>
@@ -1258,12 +1258,12 @@ const ProjectDetail = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
               <img
                 src={childrensRoomActive}
-                alt="Children's room active zone"
+                alt="Children’s room active zone"
                 className="w-full h-auto"
               />
               <img
                 src={childrensRoomCalm}
-                alt="Children's room calm zone"
+                alt="Children’s room calm zone"
                 className="w-full h-auto"
               />
             </div>
@@ -1280,12 +1280,12 @@ const ProjectDetail = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
               <img
                 src={childrensRoomLight1}
-                alt="Children's room night lighting"
+                alt="Children’s room night lighting"
                 className="w-full h-auto"
               />
               <img
                 src={childrensRoomLight2}
-                alt="Children's room sleep zone lighting"
+                alt="Children’s room sleep zone lighting"
                 className="w-full h-auto"
               />
             </div>
@@ -1307,7 +1307,7 @@ const ProjectDetail = () => {
               About project
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
-              This children's room is part of a house surrounded by nature, where the landscape becomes an integral element of the interior experience. Natural light takes a leading role in the design, shaping the atmosphere and supporting sensory balance.
+              This children’s room is part of a house surrounded by nature, where the landscape becomes an integral element of the interior experience. Natural light takes a leading role in the design, shaping the atmosphere and supporting sensory balance.
             </p>
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground mt-6">
               A large glass wall opens the room toward the outdoors, offering views of treetops, sky, and the changing play of light and shadow. These visual connections activate the visual system, reduce sensory overload, and have a calming effect on the nervous system.
@@ -1318,7 +1318,7 @@ const ProjectDetail = () => {
           <div className="max-w-container mx-auto px-4 sm:px-6 mt-16 sm:mt-24">
             <img
               src={childrensRoom2Nature}
-              alt="Children's room with nature view and climbing wall"
+              alt="Children’s room with nature view and climbing wall"
               className="w-full h-auto"
               loading="lazy"
             />
@@ -1337,7 +1337,7 @@ const ProjectDetail = () => {
               The surrounding natural environment directly influenced the choice of materials, colors, and spatial atmosphere. Soft tones, natural textures, and warm materials were selected to reflect the outdoor context and create a sense of calm and continuity between inside and outside.
             </p>
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground mt-6">
-              Designed through neurodesign principles, the space supports the child's nervous system by combining natural light, clear spatial organization, and balanced sensory input. The room encourages exploration and movement, while also offering moments of rest and regulation.
+              Designed through neurodesign principles, the space supports the child’s nervous system by combining natural light, clear spatial organization, and balanced sensory input. The room encourages exploration and movement, while also offering moments of rest and regulation.
             </p>
           </div>
 
@@ -1345,7 +1345,7 @@ const ProjectDetail = () => {
           <div className="max-w-container mx-auto px-4 sm:px-6 mt-16 sm:mt-24">
             <img
               src={childrensRoom2Climbing}
-              alt="Children's room interior with climbing wall and wooden elements"
+              alt="Children’s room interior with climbing wall and wooden elements"
               className="w-full h-auto"
               loading="lazy"
             />
@@ -1381,7 +1381,7 @@ const ProjectDetail = () => {
           {/* Final text */}
           <div className="max-w-container mx-auto px-4 sm:px-6 text-center mt-16 sm:mt-24">
             <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
-              By integrating natural light, nature-inspired materials, and neurodesign principles, this children's room becomes a dynamic yet calming environment that supports healthy development, independence, and emotional balance.
+              By integrating natural light, nature-inspired materials, and neurodesign principles, this children’s room becomes a dynamic yet calming environment that supports healthy development, independence, and emotional balance.
             </p>
           </div>
         </section>

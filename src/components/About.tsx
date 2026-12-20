@@ -11,7 +11,7 @@ const About = () => {
               After studying industrial design at the School of Design in Zagreb, I spent my first years designing interiors, physical products and large retail environments. That work taught me to design inside real constraints: budgets, deadlines, building sites, and many people who each need something different.
             </p>
             <p>
-              Today I bring that to digital products. I&apos;ve run user research and usability testing for an EU-funded web platform, designed an e-commerce system for an international brand, and developed case studies in B2B and AI-assisted products.
+              Today I bring that to digital products. I’ve run user research and usability testing for an EU-funded web platform, designed an e-commerce design system for a concept pet food brand, and developed case studies in B2B and AI-assisted products.
             </p>
             <p>
               Across all of it the approach is the same: watch how people actually work, then design the simplest thing that fits.

@@ -22,7 +22,7 @@ const Neurodesign = () => {
 
             <div className="mt-8 lg:mt-12 space-y-4 lg:space-y-6 text-base/[1.45] lg:text-xl/[1.45] font-light tracking-tight text-foreground/80">
               <p>
-                Neurodesign starts from how the brain actually takes in the world: what draws attention, what overloads it, and what makes a choice feel easy. I use it as a working method, whether I&apos;m designing children&apos;s spaces or an interface.
+                Neurodesign starts from how the brain actually takes in the world: what draws attention, what overloads it, and what makes a choice feel easy. I use it as a working method, whether I’m designing children’s spaces or an interface.
               </p>
               <p>
                 In digital products that means fewer decisions per screen, clear feedback and a pace that respects attention. In spaces and products for children it means designing for play, sensory balance and growth.

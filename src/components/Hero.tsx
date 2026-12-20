@@ -116,7 +116,7 @@ const Hero = () => {
           ))}
         </h1>
         <p className="hero-paragraph text-base/[1.45] sm:text-lg/[1.45] md:text-xl/[1.45] font-light mt-4 md:mt-6 tracking-tight text-foreground/80 max-w-hero">
-          I&apos;m Dora. I design B2B tools, e-commerce and AI-assisted products end to end, from research to tested interface. Before screens I designed spaces and physical products, so I start from how people actually work.
+          I’m Dora. I design B2B tools, e-commerce and AI-assisted products end to end, from research to tested interface. Before screens I designed spaces and physical products, so I start from how people actually work.
         </p>
       </div>
     </section>

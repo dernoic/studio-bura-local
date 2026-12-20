@@ -72,16 +72,17 @@ export const projects: Project[] = [
     subtitle: "Retail build risk triage",
     category: "B2B product design",
     collection: "digital",
-    project: "Concept",
+    project: "Self-initiated concept",
     image: Risk_Dash_main,
     thumbnail: riskTriageThumb,
     thumbnailAlt: "Risk triage web app on a laptop flagging a paint step at risk, with the task view on a phone",
     seoDescription:
       "B2B concept for retail store builds: a web app that separates late steps from blocked ones and drafts an AI nudge, while the coordinator makes the call.",
     info: [
-      { label: "Project", value: "Concept" },
+      { label: "Project", value: "Self-initiated concept" },
       { label: "Type", value: "Web app" },
     ],
+    tagline: "Dependency mapping | Human-in-the-loop AI | Native mobile",
     gallery: [],
     caseStudy: {
       accent: "218 75.6% 46.7%", // #1D5FD1
@@ -193,7 +194,7 @@ export const projects: Project[] = [
         heading: "First, map how a build actually chains",
         paragraphs: [
           [
-            "Before any screen, I mapped the real dependency chain;",
+            "Before any screen, I mapped the real dependency chain:",
             "what waits on what, what resolves itself, what needs a human.",
             "That map is what the tool reasons over and what the AI later reads for risk.",
           ],
@@ -391,7 +392,7 @@ export const projects: Project[] = [
         heading: "Late isn’t the same as at risk",
         paragraphs: [
           [
-            "Several steps look late at once, so a coordinator either chases all of them or misses the one that matters. The AI reads the live chain and ranks the steps by what hangs on them and puts the one that can still cost the launch on top.",
+            "Several steps look late at once, so a coordinator either chases all of them or misses the one that matters. The AI reads the live chain and ranks the steps by what hangs on them, and puts the one that can still cost the launch on top.",
           ],
           ["It drafts the nudge; it never sends it."],
           ["The call stays the coordinator’s."],
@@ -491,7 +492,7 @@ export const projects: Project[] = [
             label: "How I kept it on track",
             items: [
               "Wrote the brief and a project .md file before anything else, so every session came back to them, even when I drifted.",
-              "Defined the terminology once and held it to it.",
+              "Defined the terminology once and held the AI to it.",
               "Found the pain points myself before asking it, and walked it through real scenarios step by step, including details too obvious for me to mention.",
             ],
           },
@@ -519,7 +520,7 @@ export const projects: Project[] = [
           },
         ],
         statement: ["When risk surfaces at 8am,", "the 4pm scramble stops being one person’s to carry."],
-        disclaimer: "Data shown is illustrative and does not reflect real client figures.",
+        disclaimer: "All data shown is illustrative.",
       },
     },
   },
@@ -539,6 +540,7 @@ export const projects: Project[] = [
       { label: "Project", value: "Nordic Paws · Concept redesign" },
       { label: "Type", value: "Responsive web" },
     ],
+    tagline: "Design system | Responsive web | Developer handoff",
     gallery: [],
     handoff: {
       label: "Handoff",
@@ -580,7 +582,7 @@ export const projects: Project[] = [
     project: "Yolks · Concept",
     image: yolks_main,
     thumbnail: parentingThumb,
-    thumbnailAlt: "Parenting app dashboard on a laptop showing today's focus, a suggested activity and zone buttons",
+    thumbnailAlt: "Parenting app dashboard on a laptop showing today’s focus, a suggested activity and zone buttons",
     seoDescription:
       "Yolks, an AI-assisted concept web app that suggests activities for parents based on how their child feels: active, calm or overwhelmed. Grounded in neurodesign.",
     info: [
@@ -618,7 +620,7 @@ export const projects: Project[] = [
       "MatchPoint, a mobile app concept for finding tennis partners at your level, booking courts and staying motivated through light gamification.",
     info: [
       { label: "Project", value: "MatchPoint · Concept" },
-      { label: "Type", value: "Mobile App" },
+      { label: "Type", value: "Mobile app" },
     ],
     tagline: "Tennis matching | Court booking | Gamification",
     gallery: [],
@@ -629,12 +631,12 @@ export const projects: Project[] = [
     subtitle: "Strava in-run coaching",
     category: "Feature design",
     collection: "digital",
-    project: "Concept · Not affiliated with Strava",
+    project: "Run Flow · Concept · Not affiliated with Strava",
     image: StravaUI_main,
     seoDescription:
       "In-run coaching feature concept for Strava, shaped by behavioural insight and interaction design. An independent concept, not affiliated with Strava.",
     info: [
-      { label: "Project", value: "Concept · Not affiliated with Strava" },
+      { label: "Project", value: "Run Flow · Concept · Not affiliated with Strava" },
       { label: "Type", value: "Mobile app" },
     ],
     tagline: "UX concept | Interaction design | Behavioural insight",
@@ -682,7 +684,7 @@ export const projects: Project[] = [
     project: "2025",
     image: cho7Main,
     seoDescription:
-      "Residential interior concept: an open-plan kitchen and living area with an island, more natural light and warm, earthy tones, around Wegner's CH07 Shell Chair.",
+      "Residential interior concept: an open-plan kitchen and living area with an island, more natural light and warm, earthy tones, around Wegner’s CH07 Shell Chair.",
     info: [
       { label: "Project", value: "2025" },
       { label: "Type", value: "Private apartment" },
@@ -709,31 +711,31 @@ export const projects: Project[] = [
   },
   {
     id: "childrens-room",
-    title: "Children's room",
+    title: "Children’s room",
     subtitle: "Interior design",
     category: "Interior design",
     collection: "interior",
     project: "2025",
     image: childrensRoomMain,
     seoDescription:
-      "A sensory-oriented children's room that grows with the child: clear active and calm zones, a sensory wall and movement equipment, based on neurodesign.",
+      "A sensory-oriented children’s room that grows with the child: clear active and calm zones, a sensory wall and movement equipment, based on neurodesign.",
     info: [
       { label: "Project", value: "2025" },
       { label: "Type", value: "Private housing" },
     ],
-    tagline: "Sensory-oriented children's environment",
+    tagline: "Sensory-oriented children’s environment",
     gallery: [], 
   },
   {
     id: "childrens-room-2",
-    title: "Children's room",
+    title: "Children’s room",
     subtitle: "Interior design",
     category: "Interior design",
     collection: "interior",
     project: "2025",
     image: childrensRoom2Main,
     seoDescription:
-      "A children's room in a house surrounded by nature: natural light, a large glass wall, natural materials and a climbing wall, guided by neurodesign.",
+      "A children’s room in a house surrounded by nature: natural light, a large glass wall, natural materials and a climbing wall, guided by neurodesign.",
     info: [
       { label: "Project", value: "2025" },
       { label: "Type", value: "Private housing" },
