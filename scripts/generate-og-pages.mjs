@@ -9,6 +9,9 @@
 // exactly as it does from index.html or 404.html. dist/404.html is left alone and stays the fallback
 // for every other route.
 //
+// It also writes an entry for routes inside a project (SUB_PAGES, e.g. the risk triage prototype), small
+// redirect pages for old addresses (REDIRECTS) and dist/sitemap.xml, which robots.txt points to.
+//
 // Why a Vite SSR build: src/data/projects.ts imports its images through Vite (vite-imagetools turns
 // them into hashed .webp files), so plain Node or tsx cannot load it. Compiling just that module with
 // Vite's SSR build, using the project's own vite.config.ts, turns every image import into the same
@@ -43,6 +46,24 @@ const LISTING_DESCRIPTIONS = {
     "Digital product design case studies by Studio Bura: B2B tools, e-commerce, AI-assisted and mobile products, from research to tested interface.",
   interior:
     "Interior design projects by Studio Bura: residential spaces and sensory, neurodesign-based children's rooms.",
+};
+
+// Routes inside a project that need their own entry, so a shared or direct link gets a 200 and the
+// project's preview instead of GitHub Pages' 404. Each takes the preview image of its project.
+const SUB_PAGES = [
+  {
+    sitePath: "/projects/digital/risk-triage-tool/prototype/",
+    projectId: "risk-triage-tool",
+    title: "Retail build risk triage: prototype",
+    description:
+      "Clickable coded prototype of Retail build risk triage, a B2B concept for retail store builds, where the AI drafts the nudge and the coordinator makes the call.",
+  },
+];
+
+// Old addresses that were shared before a project was renamed. Each gets a small page that sends the
+// visitor (and search engines, through the canonical link) on to the current address.
+const REDIRECTS = {
+  "/projects/digital/risk-dashboard/": "/projects/digital/risk-triage-tool/",
 };
 
 // The site's background colour as hex, from the :root --background (HSL) in src/index.css.
@@ -316,6 +337,17 @@ async function main() {
     ),
     ...projects.map((project) => projectPage(project, __ogPreviewJpgs)),
   ];
+  for (const sub of SUB_PAGES) {
+    const parent = pages.find((page) => page.sitePath.endsWith(`/${sub.projectId}/`));
+    if (!parent) throw new Error(`${sub.sitePath}: no project "${sub.projectId}" for its preview image`);
+    pages.push({
+      sitePath: sub.sitePath,
+      title: `${sub.title} — ${SITE_NAME}`,
+      description: checkDescription(sub.description, sub.sitePath),
+      type: "website",
+      image: parent.image,
+    });
+  }
   rmSync(SSR_OUT_DIR, { recursive: true, force: true });
 
   for (const page of pages) {
@@ -332,6 +364,49 @@ async function main() {
     const size = `${image.width}x${image.height}, ${Math.round(image.bytes / 1000)} kB`;
     console.log(`  ${file}  ->  ${image.url.replace(SITE_URL, "")}  (${size})`);
   }
+
+  writeRedirects(pages);
+  writeSitemap(pages);
+}
+
+// --- Redirects and sitemap ----------------------------------------------------------------------
+
+function writeRedirects(pages) {
+  for (const [from, to] of Object.entries(REDIRECTS)) {
+    if (!pages.some((page) => page.sitePath === to)) throw new Error(`redirect ${from}: target ${to} is not a page`);
+    const target = escapeHtml(pageUrl(to));
+    const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Moved — ${escapeHtml(SITE_NAME)}</title>
+    <link rel="canonical" href="${target}" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content="0; url=${target}" />
+    <script>location.replace(${JSON.stringify(pageUrl(to))} + location.search + location.hash);</script>
+  </head>
+  <body>
+    <p>This page has moved to <a href="${target}">${target}</a>.</p>
+  </body>
+</html>
+`;
+    const file = path.join(DIST, from, "index.html");
+    mkdirSync(path.dirname(file), { recursive: true });
+    writeFileSync(file, html);
+    console.log(`[og-pages] redirect ${from} -> ${to}`);
+  }
+}
+
+// Every page with its own entry, plus the home page. robots.txt points here.
+function writeSitemap(pages) {
+  const urls = [pageUrl("/"), ...pages.map((page) => page.url)];
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((url) => `  <url><loc>${escapeHtml(url)}</loc></url>`).join("\n")}
+</urlset>
+`;
+  writeFileSync(path.join(DIST, "sitemap.xml"), xml);
+  console.log(`[og-pages] wrote dist/sitemap.xml with ${urls.length} addresses`);
 }
 
 main().catch((error) => {
