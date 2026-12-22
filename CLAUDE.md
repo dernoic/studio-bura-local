@@ -81,6 +81,17 @@ Case study pages (src/pages/ProjectDetail.tsx) are being converted from exported
 - Keep the overlay out of production: string paths behind `import.meta.env.DEV`, never an `import`, and the overlay image's width and offset as inline styles, not classes. Production builds then contain no design-ref paths and no overlay image, and `npm run build` works without `design-ref/`. That matters: the site deploys from GitHub Actions (.github/workflows/deploy.yml), which runs `npm ci` and `npm run build` on a clean checkout of main at every push and publishes `dist` to the gh-pages branch, and that checkout has no `design-ref/`.
 - Check at 1440 (the Figma width: 1352px content), 1280, 390 and 320, then run `npm run build`. For a section with its own breakpoint, also check both sides of it (FloorFlow: 1280 and 1024). For a section that scrolls sideways, confirm it fits at 1280 and that at 390 and 320 only its container scrolls, not the page.
 
+## Motion demos
+
+Working UI demos shown in case studies (a product component that demonstrates itself and can be clicked) follow the `ui-motion-from-figma` skill. On this site:
+
+- Reference implementation: `SubscribeSaveDemo` (`src/components/SubscribeSaveDemo.tsx` + `.css`), placed over the static card in the e-commerce case study's Conversion image in `ProjectDetail.tsx`. New demos follow its pattern: the Figma frame laid out at its own size and scaled to the width it gets, state in `data-*` attributes, the motion spec as a comment at the top of the CSS, a demo loop only on screen, a pause on hover, a stop after the first real click, and reduced motion without a demo.
+- Reuse the hooks: `useInView` (`src/hooks/use-in-view.ts`) and `usePrefersReducedMotion` (`src/hooks/use-prefers-reduced-motion.ts`).
+- A demo over a case study image is positioned in % of the image, with a white patch over the static element under it; the image file stays in the repo.
+- The demo's caption sits inside the scaled frame (so it scales with the image around it), in Poppins and `ink-muted`, about the `annotation` size at 1440 (20 frame px in `SubscribeSaveDemo`), and says how the demo was made (e.g. “Motion spec designed in Jitter, implemented in code with AI.”).
+- Product UI inside a demo keeps its own design system, not the site's tokens. Nordic Paws (e-commerce case study): Figma file `SW_TT_Dora_Ernoic` (key `oGiDSmaZjHUg6rz1qRgg34`) holds the components and states; text #2b2a28, muted #94918e, sale #c04a4a, border #dad8d5, selected/primary #2f6b5d, success icon #3F7A5F; Inter 400/500/700 (self-hosted through `@fontsource/inter`, Latin subset), 14/20 and 16/24; radius 12.
+- Nordic Paws prices follow one logic, so demos stay consistent: the crossed-out price is what the item costs on its own today; Subscribe & save and bundles take a further 10% off that price.
+
 ## Site maintenance
 
 Technical health of the live site (status codes, link previews, sitemap, old links, alt text, image weight) follows `.claude/skills/site-maintenance/SKILL.md`. Changes go on a `maintenance/…` branch as a pull request, never straight to main.
